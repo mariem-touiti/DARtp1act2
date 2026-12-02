@@ -47,14 +47,14 @@ DataOutputStream out = new DataOutputStream(socket.getOutputStream());
 
 ### Côté Client
 
-![Client](captures/client.png)
+
 
 Le client envoie plusieurs entiers et reçoit le bon résultat pour chacun :
 `5 * 5 = 25` et `2 * 5 = 10`.
 
 ### Côté Serveur
 
-![Serveur](captures/serveur.png)
+
 
 Le serveur accepte la connexion du client, reçoit chaque entier, calcule `x * 5`
 et renvoie le résultat. La saisie de `0` termine la communication des deux côtés.

@@ -1,7 +1,6 @@
 # TP1 – Activité 2 : Service de calculatrice
 
-**Matière :** Développement d'applications réparties — LSI 3 (2026–2027)
-**Étudiant(e) :** Nom Prénom
+
 
 ## Objectif
 
